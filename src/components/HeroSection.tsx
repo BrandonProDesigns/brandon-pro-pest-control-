@@ -3,7 +3,7 @@ import { Shield, ArrowRight } from "lucide-react";
 import heroImage from "@/assets/hero-technician.jpg";
 
 const HeroSection = () => {
-  const phoneNumber = "0737742151";
+  const phoneNumber = "0721073197";
   const whatsappLink = `https://wa.me/27${phoneNumber.slice(1)}?text=Hi%20Blested%20Pest%20Control,%20I%20would%20like%20to%20book%20an%20inspection.`;
 
   return (
@@ -49,7 +49,7 @@ const HeroSection = () => {
             </a>
             <a href={`tel:${phoneNumber}`}>
               <Button variant="outline" size="xl" className="w-full sm:w-auto border-white text-white hover:bg-white hover:text-foreground">
-                Call 073 774 2151
+                Call 072 107 3197
               </Button>
             </a>
           </div>

@@ -3,7 +3,7 @@ import logo from "@/assets/logo.jpeg";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
-  const phoneNumber = "0737742151";
+  const phoneNumber = "0721073197";
   const whatsappLink = `https://wa.me/27${phoneNumber.slice(1)}?text=Hi%20Blested%20Pest%20Control,%20I%20need%20help%20with%20a%20pest%20problem.`;
 
   return (
@@ -31,7 +31,7 @@ const Footer = () => {
                 className="flex items-center gap-3 text-white/70 hover:text-primary transition-colors"
               >
                 <Phone className="w-5 h-5 text-primary" />
-                <span>073 774 2151</span>
+                <span>072 107 3197</span>
               </a>
               <a
                 href="mailto:Blested45@gmail.com"
